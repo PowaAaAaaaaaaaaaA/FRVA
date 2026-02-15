@@ -8,7 +8,7 @@ function page() {
         <div className="h-[20%] p-2 flex flex-col justify-center items-center text-black">
         {LogoHeader()}
         <h2 className="text-center">Municipality of Social Welfare and Development Office</h2>
-        <p className='text-[0.6rem] lg:text-[0.8rem] text-center'>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <p className='text-[0.6rem] lg:text-[0.8rem] text-center'>Loresm ipsum dolor sit amet consectetur adipisicing elit.</p>
         <p className='text-[0.6rem] lg:text-[0.8rem] text-center'>Lorem ipsum dolor sit amet consectetur</p>
         <p className='text-[0.6rem] lg:text-[0.8rem] text-center'>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
         </div>
